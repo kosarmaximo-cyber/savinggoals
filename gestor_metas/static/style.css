@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+form.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+form.form input, form.form button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+form.form button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+form.form button:hover {
+  background: #2ecc71;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+tr:hover {
+  background: #f9f9f9;
+}
+
+.inline-form {
+  display: inline-block;
+}
+
+.inline-form input {
+  width: 80px;
+  padding: 5px;
+}
+
+.inline-form button {
+  background: #2980b9;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.inline-form button:hover {
+  background: #3498db;
+}
+
+a.delete {
+  margin-left: 10px;
+  text-decoration: none;
+  color: red;
+  font-size: 18px;
+}
